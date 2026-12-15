@@ -1,13 +1,13 @@
 # Bramblewick — Spot the Difference
 
-[![GitHub repo size](https://img.shields.io/github/repo-size/E29A/spot-difference-v3)](https://github.com/E29A/spot-difference-v3)
-[![GitHub last commit](https://img.shields.io/github/last-commit/E29A/spot-difference-v3)](https://github.com/E29A/spot-difference-v3)
-[![GitHub license](https://img.shields.io/github/license/E29A/spot-difference-v3)](https://github.com/E29A/spot-difference-v3/blob/main/LICENSE)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/E29A/spot-difference-v3/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/E29A/spot-difference-v3/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 A whimsical animal-village spot-the-difference game, painted entirely in
 code on canvas — no external assets, fonts or network. Built for the
 make.fun bounty:
-https://make.fun/bounties/best-spot-the-difference-game-20261215-0400
+https://make.fun/bounty/best-spot-the-difference-game-20261215-0400
 
 Meet the villagers of Bramblewick: Bruno the bear baker, Fiona the fox
 postmistress, Professor Hoot the owl librarian, Pip the frog, Rosie the
